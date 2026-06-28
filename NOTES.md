@@ -69,6 +69,7 @@ The API simply says:
 Kafka stores that event.
 
 Later...
+
 ```
 Kafka
 
@@ -110,6 +111,7 @@ When someone uploads a photo:
 ```
 Upload API
 ```
+
 #### does NOT immediately
 
 - generate thumbnails
@@ -145,7 +147,6 @@ Analytics
 ```
 
 Each service works separately.
-
 
 ## 3. Core Vocabulary
 
@@ -234,7 +235,6 @@ Offset 2
 
 Consumers remember the last offset they processed, allowing them to resume where they left off.
 
-
 #### A Complete Flow
 
 ```
@@ -260,7 +260,6 @@ Send Email        Update Stock
 ```
 
 Notice that the producer doesn't know who is consuming the message. It only writes to the <Code>orders</Code> topic.
-
 
 Kafka is an event log where producers write events and consumers read them independently.
 

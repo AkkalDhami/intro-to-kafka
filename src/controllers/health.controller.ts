@@ -20,6 +20,7 @@ export const healthCheck = AsyncHandler(
  * Detailed health check with system information
  * GET /api/health/detailed
  */
+
 export const detailedHealthCheck = AsyncHandler(
   async (_req: Request, res: Response) => {
     const healthData = {
